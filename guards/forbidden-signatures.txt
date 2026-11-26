@@ -1,0 +1,4 @@
+@defaultMessage Use System.nanoTime() for elapsed time
+java.lang.System#currentTimeMillis()
+java.time.Instant#now()
+java.time.LocalDateTime#now()
