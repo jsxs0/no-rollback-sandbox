@@ -1,6 +1,6 @@
 # no-rollback-sandbox
 
-Small Java examples for my talk at JJUG CCC 2026 Fall (Tokyo, 28 November 2026):
+Small Java examples for my talk:
 **When the Code Moves Metal: Verifying AI-Written Code Where There Is No Rollback**.
 
 Each example is a mistake that compiles, looks reasonable in review, and passes a happy-path test.
